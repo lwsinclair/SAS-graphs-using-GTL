@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-12T02:35:08.030721Z",
+  "_captured_run_id": "r_019eb9ada0ac76e28d79ead48a5183f7",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: STATGRAPH template 'histogram' has been stored.",
+    "NOTE: PROC SGRENDER output written to: ./ods_output/hist.png",
+    "NOTE: PROC MEANS",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

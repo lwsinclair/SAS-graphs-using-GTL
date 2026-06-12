@@ -1,0 +1,11 @@
+                                      Response category counts for waterfall plot                                       
+
+                                                   The FREQ Procedure
+
+                                      Cumulative    Cumulative
+response    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+CR                  1      5.56            1         5.56
+PD                  4     22.22            5        27.78
+PR                  5     27.78           10        55.56
+SD                  8     44.44           18       100.00

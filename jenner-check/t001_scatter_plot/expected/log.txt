@@ -1,0 +1,29 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA heart2
+
+NOTE: Processing inline DATALINES (32 lines)
+
+NOTE: Read 32 rows from DATALINES.
+NOTE: Wrote heart2 (32 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT trt defined (2 ranges).
+NOTE: PROC TEMPLATE 1 template(s)
+
+NOTE: STATGRAPH template 'scat' has been stored.
+NOTE: ODS HTML: Destination opened (file=scatter.html).
+NOTE: ODS Graphics settings reset to defaults.
+NOTE: ODS Graphics image-name index reset.
+NOTE: ODS Graphics is ON (width=6.5in, height=5.5in, format=PNG).
+NOTE: PROC SGRENDER data=heart2 template=scat
+
+NOTE: PROC SGRENDER output written to: ./ods_output/scatter.png
+NOTE: PROC PRINT data=heart2
+
+NOTE: PROC PRINT completed: 5 observations printed, 4 variables

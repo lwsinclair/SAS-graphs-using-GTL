@@ -1,0 +1,9 @@
+                                      Summary stats for sashelp.heart systolic BP                                       
+
+                                                  The MEANS Procedure
+
+ Variable                       N   N Miss         Minimum         Maximum            Mean
+ -----------------------------------------------------------------------------------------
+ Systolic blood pressure       50        0     112.0000000     162.0000000     136.4000000
+ -----------------------------------------------------------------------------------------
+

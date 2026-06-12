@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-06-12T02:35:08.031009Z",
+  "_captured_run_id": "r_019eb9ae721473b2abd0535a4c257d44",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 18 rows from DATALINES.",
+    "NOTE: Wrote wf2 (18 rows, 4 columns).",
+    "NOTE: Read 18 rows from wf2.",
+    "NOTE: Wrote wf2 (18 rows, 4 columns).",
+    "NOTE: STATGRAPH template 'waterfall' has been stored."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

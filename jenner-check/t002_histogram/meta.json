@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_histogram",
+  "source_file": "2_histogram.sas",
+  "source_blob_sha": "74036400715c885d5f66cd5ef55c10610b9977c4",
+  "source_commit": "2df1887b40441b56c40d726700b1af331185a130",
+  "tier": "real_data",
+  "notes": "GTL histogram of systolic BP frequency distribution using sashelp.heart (built-in dataset — no data substitution needed). ODS RTF replaced with ODS HTML for portability. Added PROC MEANS for output verification."
+}

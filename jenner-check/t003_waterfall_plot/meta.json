@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_waterfall_plot",
+  "source_file": "7_waterfall plot.sas",
+  "source_blob_sha": "ffb59007009d11763b14d184b98eb31ac07f51b4",
+  "source_commit": "2df1887b40441b56c40d726700b1af331185a130",
+  "tier": "real_data",
+  "notes": "GTL waterfall plot showing best % change in tumor size by subject, grouped by response category (CR/PR/SD/PD). Original imports from H:\\GTL paper\\Input_data.xlsx sheet 7.Waterfallplot; substituted with 18-row inline mock dataset. Removed symbolchar unicode arrow (not needed for core test). ODS RTF replaced with ODS HTML."
+}

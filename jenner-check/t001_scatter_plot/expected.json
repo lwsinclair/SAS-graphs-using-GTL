@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-06-12T02:35:08.030270Z",
+  "_captured_run_id": "r_019eb9acaa0d7450a8078dc46acd64f9",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 32 rows from DATALINES.",
+    "NOTE: Wrote heart2 (32 rows, 4 columns).",
+    "NOTE: STATGRAPH template 'scat' has been stored.",
+    "NOTE: PROC SGRENDER output written to: ./ods_output/scatter.png",
+    "NOTE: PROC PRINT data=heart2"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

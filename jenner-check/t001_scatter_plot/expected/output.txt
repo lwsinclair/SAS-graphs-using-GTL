@@ -1,0 +1,11 @@
+                                           Sample of scatter plot input data                                            
+
+  Obs  SUBJECT  ADY  SYSTOLIC  TRTN
+    1  001        1       115     0
+    2  001        8       118     0
+    3  001       15       122     0
+    4  001       22       125     0
+    5  002        1       130     1
+
+... 27 more observations (showing 5 of 32)
+

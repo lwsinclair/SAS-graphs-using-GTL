@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_scatter_plot",
+  "source_file": "1_scatter plot.sas",
+  "source_blob_sha": "5a5bee5a3789427774ec9b4ec5caf105f30f91f8",
+  "source_commit": "2df1887b40441b56c40d726700b1af331185a130",
+  "tier": "real_data",
+  "notes": "GTL scatter plot of systolic BP over time by treatment group. Original imports from H:\\GTL paper\\Input_data.xlsx sheet 1.Scatter; substituted with inline mock data (32 rows, 2 subjects per treatment, 4 visits). ODS RTF replaced with ODS HTML for portability."
+}
